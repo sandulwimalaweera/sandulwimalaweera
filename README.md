@@ -1,45 +1,171 @@
-# 👋 Hi, I'm Sandul Wimalaweera
+<div align="center">
 
-**Software Developer | Flutter & Full-Stack Enthusiast**
+# 👋 Hello, I'm Sandul Wimalaweera
 
-I build practical mobile and web applications, with hands-on experience across Dart/Flutter, PHP, Python, Java, databases, REST APIs, and CI/CD workflows.
+### Software Developer | Flutter & Full-Stack Developer | Technology Enthusiast
 
-- 📍 Sri Lanka
-- 💼 Software development and application engineering
-- 🌱 Currently learning modern testing, automation, and software engineering practices
-- 📄 [Download my CV](./Sandul_Wimalaweera_CV%20n.pdf)
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=850&lines=Building+Modern+Mobile+and+Web+Apps;Flutter+%7C+Dart+%7C+Python+%7C+Java;Full-Stack+Software+Development;Creating+Practical+Digital+Solutions;CI%2FCD+and+Automation+Learner" alt="Typing SVG" />
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=sandulwimalaweera&label=Profile+Views&color=58A6FF&style=for-the-badge" alt="Profile Views" />
+
+</div>
+
+---
+
+# 🙋‍♂️ About Me
+
+```yaml
+Name: Sandul Wimalaweera
+Role: Software Developer & Application Engineer
+Location: Sri Lanka
+Focus: Mobile Apps, Full-Stack Development & Automation
+Learning: Modern Software Engineering, Testing & CI/CD
+Passion: Building practical, reliable and user-friendly applications
+Email: Available in my CV
+```
+
+- 📱 Developing mobile applications with **Flutter and Dart**
+- 🌐 Building web applications with **PHP, HTML, CSS and JavaScript**
+- 🧪 Exploring **Test-Driven Development** and software testing
+- ⚙️ Learning **GitHub Actions**, CI/CD, automation and DevOps workflows
+- ☕ Experienced with **Python and Java** application development
+- 📄 [Download My CV](./Sandul_Wimalaweera_CV%20n.pdf)
 - 🔗 [LinkedIn](https://www.linkedin.com/in/sandul-wimalaweera-a64456296)
 - 💻 [GitHub](https://github.com/sandulwimalaweera)
 
-## 🚀 Featured Projects
+---
 
-- **[SUWADERM](https://github.com/sandulwimalaweera/SUWADERM)** — Dart application project
-- **[Expense Tracker](https://github.com/sandulwimalaweera/expense_tracker)** — Flutter expense management application
-- **[Personal Portfolio](https://github.com/sandulwimalaweera/personal-portfolio)** — My personal portfolio website
-- **[GitHub Actions First App](https://github.com/sandulwimalaweera/github-action-first-app)** — CI/CD and GitHub Actions experiments
-- **[Test App](https://github.com/sandulwimalaweera/test-app)** — Web application testing project
-- **[TDD AI App 3](https://github.com/sandulwimalaweera/tdd_ai_app_3)** — PHP project exploring test-driven development
+# 🤝 Connect With Me
 
-## 🛠️ Technology Stack
+<div align="center">
 
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+<a href="https://github.com/sandulwimalaweera">
+  <img src="https://skillicons.dev/icons?i=github" />
+</a>
+<a href="https://www.linkedin.com/in/sandul-wimalaweera-a64456296">
+  <img src="https://skillicons.dev/icons?i=linkedin" />
+</a>
 
-## 📊 GitHub Statistics
+</div>
 
-![Sandul's GitHub Stats](https://github-readme-stats.vercel.app/api?username=sandulwimalaweera&show_icons=true&theme=tokyonight&hide_border=true)
+---
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sandulwimalaweera&layout=compact&theme=tokyonight&hide_border=true)
+# 🧰 Tech Stack
 
-## 🤝 Let's Connect
+<div align="center">
 
-- [LinkedIn](https://www.linkedin.com/in/sandul-wimalaweera-a64456296)
-- [GitHub](https://github.com/sandulwimalaweera)
+### 📱 Mobile Development
 
-> Open to learning, collaboration, internships, and software-development opportunities.
+<img src="https://skillicons.dev/icons?i=dart,flutter" />
+
+<br><br>
+
+### 🌐 Web Development
+
+<img src="https://skillicons.dev/icons?i=html,css,js,php" />
+
+<br><br>
+
+### 💻 Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,java,dart,php" />
+
+<br><br>
+
+### 🗄️ Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,androidstudio,laravel,mysql" />
+
+</div>
+
+---
+
+# 🚀 Featured Projects
+
+| Project | Description |
+|---|---|
+| [SUWADERM](https://github.com/sandulwimalaweera/SUWADERM) | Dart-based application project |
+| [Expense Tracker](https://github.com/sandulwimalaweera/expense_tracker) | Flutter mobile app for tracking expenses |
+| [Personal Portfolio](https://github.com/sandulwimalaweera/personal-portfolio) | Personal portfolio website |
+| [GitHub Actions Demo](https://github.com/sandulwimalaweera/github-action-first-app) | CI/CD and GitHub Actions experiments |
+| [Test App](https://github.com/sandulwimalaweera/test-app) | Web application testing project |
+| [TDD AI App 3](https://github.com/sandulwimalaweera/tdd_ai_app_3) | PHP project exploring test-driven development |
+| [CI-CD](https://github.com/sandulwimalaweera/CI-CD) | Python CI/CD experimentation |
+
+---
+
+# 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=sandulwimalaweera&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sandulwimalaweera&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+
+</div>
+
+<br>
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=sandulwimalaweera&theme=tokyonight&hide_border=true&background=0D1117" />
+
+</div>
+
+---
+
+# 🏆 GitHub Achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=sandulwimalaweera&theme=algolia&no-frame=true&margin-w=12&margin-h=12" />
+
+</div>
+
+---
+
+# 🎯 Current Focus
+
+```text
+▸ Building modern Flutter applications
+▸ Developing full-stack web solutions
+▸ Creating useful software projects
+▸ Improving testing and CI/CD skills
+▸ Learning cloud and software architecture
+▸ Designing clean user experiences
+```
+
+---
+
+# 🧠 Engineering Interests
+
+<div align="center">
+
+| Mobile Development | Full-Stack Development | Automation | Software Engineering |
+|---|---|---|---|
+| Flutter Apps | Web Applications | GitHub Actions | Clean Architecture |
+| Responsive UI | REST APIs | CI/CD Pipelines | Testing & TDD |
+| Cross-Platform | Database Systems | DevOps Fundamentals | Scalable Systems |
+
+</div>
+
+---
+
+# 💡 Developer Quote
+
+<div align="center">
+
+> "Great software is not only about writing code — it is about solving real problems with creativity and engineering."
+
+</div>
+
+---
+
+<div align="center">
+
+## Thanks for visiting my profile!
+
+### Open to collaborations, internships, freelance projects and innovative ideas.
+
+</div>
