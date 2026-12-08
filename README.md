@@ -2,9 +2,9 @@
 
 # 👋 Hello, I'm Sandul Wimalaweera
 
-### Software Developer | Flutter & Full-Stack Developer | Technology Enthusiast
+### React & Laravel Web Developer | Full-Stack Developer | Technology Enthusiast
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=850&lines=Building+Modern+Mobile+and+Web+Apps;Flutter+%7C+Dart+%7C+Python+%7C+Java;Full-Stack+Software+Development;Creating+Practical+Digital+Solutions;CI%2FCD+and+Automation+Learner" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=850&lines=Building+Modern+Web+Applications;React+%7C+Laravel+%7C+PHP+%7C+JavaScript;Creating+Clean+and+Responsive+User+Experiences;Developing+Reliable+Full-Stack+Solutions;Learning+Testing+and+CI%2FCD" alt="Typing SVG" />
 
 <br>
 
@@ -18,19 +18,21 @@
 
 ```yaml
 Name: Sandul Wimalaweera
-Role: Software Developer & Application Engineer
+Role: React & Laravel Web Developer
 Location: Sri Lanka
-Focus: Mobile Apps, Full-Stack Development & Automation
-Learning: Modern Software Engineering, Testing & CI/CD
-Passion: Building practical, reliable and user-friendly applications
-Email: Available in my CV
+Focus: Full-Stack Web Development
+Frontend: React, JavaScript, HTML, CSS
+Backend: Laravel, PHP, REST APIs
+Learning: Testing, CI/CD & Software Engineering
+Passion: Building practical, reliable and user-friendly web applications
 ```
 
-- 📱 Developing mobile applications with **Flutter and Dart**
-- 🌐 Building web applications with **PHP, HTML, CSS and JavaScript**
+- ⚛️ Mainly focused on building web applications with **React and Laravel**
+- 🎨 Interested in responsive interfaces and polished user experiences
+- 🔧 Working across frontend, backend, APIs and databases
 - 🧪 Exploring **Test-Driven Development** and software testing
-- ⚙️ Learning **GitHub Actions**, CI/CD, automation and DevOps workflows
-- ☕ Experienced with **Python and Java** application development
+- ⚙️ Learning **GitHub Actions**, CI/CD and automation
+- 🐍 Also have experience with Flutter/Dart, Python and Java projects
 - 📄 [Download My CV](./Sandul_Wimalaweera_CV%20n.pdf)
 - 🔗 [LinkedIn](https://www.linkedin.com/in/sandul-wimalaweera-a64456296)
 - 💻 [GitHub](https://github.com/sandulwimalaweera)
@@ -56,27 +58,27 @@ Email: Available in my CV
 
 <div align="center">
 
-### 📱 Mobile Development
+### ⚛️ Frontend Development
 
-<img src="https://skillicons.dev/icons?i=dart,flutter" />
-
-<br><br>
-
-### 🌐 Web Development
-
-<img src="https://skillicons.dev/icons?i=html,css,js,php" />
+<img src="https://skillicons.dev/icons?i=react,js,html,css" />
 
 <br><br>
 
-### 💻 Programming Languages
+### 🔧 Backend Development
 
-<img src="https://skillicons.dev/icons?i=python,java,dart,php" />
+<img src="https://skillicons.dev/icons?i=php,laravel,mysql" />
 
 <br><br>
 
-### 🗄️ Tools & Platforms
+### 🧪 Tools & Platforms
 
-<img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,androidstudio,laravel,mysql" />
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,postman" />
+
+<br><br>
+
+### 🌱 Also Exploring
+
+<img src="https://skillicons.dev/icons?i=dart,flutter,python,java" />
 
 </div>
 
@@ -86,13 +88,12 @@ Email: Available in my CV
 
 | Project | Description |
 |---|---|
+| [TDD AI App 3](https://github.com/sandulwimalaweera/tdd_ai_app_3) | PHP project exploring test-driven development |
+| [Personal Portfolio](https://github.com/sandulwimalaweera/personal-portfolio) | Personal portfolio website |
+| [Test App](https://github.com/sandulwimalaweera/test-app) | Web application testing project |
+| [GitHub Actions Demo](https://github.com/sandulwimalaweera/github-action-first-app) | CI/CD and GitHub Actions experiments |
 | [SUWADERM](https://github.com/sandulwimalaweera/SUWADERM) | Dart-based application project |
 | [Expense Tracker](https://github.com/sandulwimalaweera/expense_tracker) | Flutter mobile app for tracking expenses |
-| [Personal Portfolio](https://github.com/sandulwimalaweera/personal-portfolio) | Personal portfolio website |
-| [GitHub Actions Demo](https://github.com/sandulwimalaweera/github-action-first-app) | CI/CD and GitHub Actions experiments |
-| [Test App](https://github.com/sandulwimalaweera/test-app) | Web application testing project |
-| [TDD AI App 3](https://github.com/sandulwimalaweera/tdd_ai_app_3) | PHP project exploring test-driven development |
-| [CI-CD](https://github.com/sandulwimalaweera/CI-CD) | Python CI/CD experimentation |
 
 ---
 
@@ -128,12 +129,12 @@ Email: Available in my CV
 # 🎯 Current Focus
 
 ```text
-▸ Building modern Flutter applications
-▸ Developing full-stack web solutions
-▸ Creating useful software projects
-▸ Improving testing and CI/CD skills
-▸ Learning cloud and software architecture
-▸ Designing clean user experiences
+▸ Building modern web applications with React
+▸ Developing backend features and APIs with Laravel
+▸ Improving frontend design and responsive UI skills
+▸ Practicing testing and test-driven development
+▸ Learning CI/CD and software delivery workflows
+▸ Creating useful, reliable full-stack projects
 ```
 
 ---
@@ -142,11 +143,11 @@ Email: Available in my CV
 
 <div align="center">
 
-| Mobile Development | Full-Stack Development | Automation | Software Engineering |
+| Frontend Development | Backend Development | Quality & Delivery | Product Engineering |
 |---|---|---|---|
-| Flutter Apps | Web Applications | GitHub Actions | Clean Architecture |
-| Responsive UI | REST APIs | CI/CD Pipelines | Testing & TDD |
-| Cross-Platform | Database Systems | DevOps Fundamentals | Scalable Systems |
+| React Applications | Laravel & PHP | Testing & TDD | Responsive UX |
+| JavaScript & CSS | REST APIs | GitHub Actions | Accessible UI |
+| Component Design | Databases | CI/CD Pipelines | Practical Solutions |
 
 </div>
 
@@ -166,6 +167,6 @@ Email: Available in my CV
 
 ## Thanks for visiting my profile!
 
-### Open to collaborations, internships, freelance projects and innovative ideas.
+### Open to learning, collaboration and web-development opportunities.
 
 </div>
